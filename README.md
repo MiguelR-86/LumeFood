@@ -42,7 +42,6 @@ Plataforma de delivery de comida desenvolvida pela **LumeStack** como ambiente d
 - Node.js 20.9+
 - PostgreSQL (local ou Neon)
 
-### 1. Instalar dependências
 
 ```bash
 npm install
